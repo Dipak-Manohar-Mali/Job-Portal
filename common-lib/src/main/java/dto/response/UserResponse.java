@@ -1,0 +1,20 @@
+package dto.response;
+
+import com.dipak.job.domain.UserRole;
+import com.dipak.job.domain.UserStatus;
+
+import java.time.LocalDateTime;
+
+public class UserResponse {
+
+    private Long id;
+    private String fullName;
+    private String email;
+    private String phone;
+    private String profileImage;
+    private UserRole role;
+    private UserStatus status;
+    private LocalDateTime lastLogin;
+    private LocalDateTime createdAt;
+
+}
