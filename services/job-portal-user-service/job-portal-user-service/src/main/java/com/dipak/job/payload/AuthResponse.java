@@ -1,7 +1,9 @@
 package com.dipak.job.payload;
 
 import dto.response.UserResponse;
+import lombok.Data;
 
+@Data
 public class AuthResponse {
 
     private String jwt;

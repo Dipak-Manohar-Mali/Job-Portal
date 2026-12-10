@@ -2,9 +2,11 @@ package dto.response;
 
 import com.dipak.job.domain.UserRole;
 import com.dipak.job.domain.UserStatus;
+import lombok.Data;
 
 import java.time.LocalDateTime;
 
+@Data
 public class UserResponse {
 
     private Long id;

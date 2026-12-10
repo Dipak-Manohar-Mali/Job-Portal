@@ -15,6 +15,7 @@ import java.time.LocalDateTime;
 @Getter
 @Setter
 @Builder
+@Table(name = "users")
 public class User {
 
     @Id
@@ -27,7 +28,7 @@ public class User {
     @Column(nullable = false)
     private String password;
 
-    @Column(nullable = false)
+    @Column(nullable = false, unique = true)
     private String email;
 
     private String phone;
@@ -50,7 +51,7 @@ public class User {
     @UpdateTimestamp
     private LocalDateTime updatedAt;
 
-    private LocalDateTime lastLong;
+    private LocalDateTime lastLogin;
 
     private LocalDateTime suspendedAt;
 
