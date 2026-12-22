@@ -11,13 +11,13 @@ import java.util.List;
 
 public interface CompanyService {
 
-    CompanyResponse createdCompany(Long ownerId, CompanyRequest req);
+//    CompanyResponse createdCompany(Long ownerId, CompanyRequest req) throws Exception;
 
-    CompanyResponse createCompany(Long ownerId, CompanyRequest req);
+    CompanyResponse createCompany(Long ownerId, CompanyRequest req) throws Exception;
 
     CompanyResponse getCompanyById(Long id) throws Exception;
 
-    CompanyResponse getMyCompany(Long ownerId);
+    CompanyResponse getMyCompany(Long ownerId) throws Exception;
 
     List<CompanyResponse> getAllCompanies(
             CompanyType companyType,
@@ -25,14 +25,14 @@ public interface CompanyService {
             CompanyStatus companyStatus
     );
 
-    CompanyResponse updateCompany(Long companyId, Long ownerId, CompanyRequest req);
+    CompanyResponse updateCompany(Long companyId, Long ownerId, CompanyRequest req) throws Exception;
 
-    CompanyResponse verifyCompany(Long companyId);
+    CompanyResponse verifyCompany(Long companyId) throws Exception;
 
-    void deleteCompany(Long companyId);
+    void deleteCompany(Long companyId,Long ownerId) throws Exception;
 
-    CompanyResponse deactivateCompany(Long companyId);
+    CompanyResponse deactivateCompany(Long companyId) throws Exception;
 
-    Company getCompanyEntityById(Long id);
+    Company getCompanyEntityById(Long id) throws Exception;
 
 }

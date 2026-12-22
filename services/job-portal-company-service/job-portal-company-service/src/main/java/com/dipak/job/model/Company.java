@@ -59,13 +59,16 @@ public class Company {
     @Enumerated(EnumType.STRING)
     private CompanyStatus status;
 
+    private boolean isVerified = false;
+
     @Column(unique = true)
     private String registrationNumber;
 
     @Column(nullable = false , unique = true)
     private Long ownerId;
 
-    @ElementCollection
+    @ElementCollection(fetch = FetchType.EAGER)
+    @Builder.Default
     private List<SocialLink> socialLinks = new ArrayList<>();
 
     private Boolean active= true;

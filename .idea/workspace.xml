@@ -4,47 +4,58 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6240138c-e2f8-4824-8b41-4bceab914cc8" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/dipak/job/domain/CompanySize.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/dipak/job/domain/CompanyStatus.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/dipak/job/domain/CompanyType.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/dipak/job/domain/IndustryType.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/dipak/job/domain/SocialPlatform.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/dto/request/CompanyRequest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/dto/response/CompanyResponse.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/dto/response/SocialLinkResponse.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/job-portal-company-service/job-portal-company-service/src/main/java/com/dipak/job/controller/HomeController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/job-portal-company-service/job-portal-company-service/src/main/java/com/dipak/job/mapper/CompanyMapper.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/job-portal-company-service/job-portal-company-service/src/main/java/com/dipak/job/model/Company.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/job-portal-company-service/job-portal-company-service/src/main/java/com/dipak/job/model/SocialLink.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/job-portal-company-service/job-portal-company-service/src/main/java/com/dipak/job/repository/CompanyRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/job-portal-company-service/job-portal-company-service/src/main/java/com/dipak/job/service/CompanyService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/job-portal-company-service/job-portal-company-service/src/main/java/com/dipak/job/service/impl/CompanyServiceImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/job-portal-user-service/job-portal-user-service/src/main/java/com/dipak/job/Service/UserService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/job-portal-user-service/job-portal-user-service/src/main/java/com/dipak/job/Service/impl/AuthServiceImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/job-portal-user-service/job-portal-user-service/src/main/java/com/dipak/job/Service/impl/UserServiceImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/job-portal-user-service/job-portal-user-service/src/main/java/com/dipak/job/config/SecurityConfig.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/job-portal-user-service/job-portal-user-service/src/main/java/com/dipak/job/controller/AuthController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/job-portal-user-service/job-portal-user-service/src/main/java/com/dipak/job/controller/UserController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/job-portal-user-service/job-portal-user-service/src/main/java/com/dipak/job/mapper/UserMapper.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/job-portal-user-service/job-portal-user-service/src/main/java/com/dipak/job/payload/LoginRequest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/job-portal-user-service/job-portal-user-service/src/main/java/com/dipak/job/payload/SignupRequest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/job-portal-user-service/job-portal-user-service/src/main/java/com/dipak/job/payload/UpdateUserRequest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/job-portal-user-service/job-portal-user-service/src/main/java/com/dipak/job/repository/UserRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/job-portal-user-service/job-portal-user-service/src/main/java/com/dipak/job/security/CustomUserDetailsService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/job-portal-user-service/job-portal-user-service/src/main/java/com/dipak/job/security/JwtConstant.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/job-portal-user-service/job-portal-user-service/src/main/java/com/dipak/job/security/JwtProvider.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/Job-Portal.iml" beforeDir="false" />
+    <list default="true" id="2b280b8a-22a4-4c5f-a347-234cb58b32bf" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/dipak/job/domain/ExperienceLevel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/dipak/job/domain/JobStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/dipak/job/domain/JobType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/dipak/job/domain/SkillCategory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/dipak/job/domain/WorkMode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/dto/request/JobCategoryRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/dto/request/JobRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/dto/response/ApiResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/dto/response/CompanySummaryResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/dto/response/JobCategoryResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/dto/response/JobResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/dto/response/JobSkillResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/dto/response/JobTagResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-company-service/job-portal-company-service/src/main/java/com/dipak/job/controller/CompanyController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/controller/JobCategoryController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/controller/JobController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/controller/JobSkillController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/controller/JobTagController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/mapper/JobCategoryMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/mapper/JobMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/mapper/JobSkillMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/mapper/JobTagMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/model/Job.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/model/JobCategory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/model/JobSkill.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/model/JobTag.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/model/embeddable/JobLocation.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/model/embeddable/SalaryRange.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/payload/JobSearchRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/payload/JobSkillRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/payload/JobTagRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/repository/JobCategoryRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/repository/JobRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/repository/JobSkillRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/repository/JobSpecification.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/repository/JobTagRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/service/JobCategoryService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/service/JobService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/service/JobSkillService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/service/JobTagService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/service/impl/JobCategoryServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/service/impl/JobServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/service/impl/JobSkillServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/job-portal-job-service/job-portal-job-service/src/main/java/com/dipak/job/service/impl/JobTagServiceImpl.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/common-lib/src/main/java/dto/response/UserResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/common-lib/src/main/java/dto/response/UserResponse.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/services/job-portal-user-service/job-portal-user-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/services/job-portal-user-service/job-portal-user-service/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/services/job-portal-user-service/job-portal-user-service/src/main/java/com/dipak/job/Service/AuthService.java" beforeDir="false" afterPath="$PROJECT_DIR$/services/job-portal-user-service/job-portal-user-service/src/main/java/com/dipak/job/Service/AuthService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/services/job-portal-user-service/job-portal-user-service/src/main/java/com/dipak/job/modal/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/services/job-portal-user-service/job-portal-user-service/src/main/java/com/dipak/job/modal/User.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/services/job-portal-user-service/job-portal-user-service/src/main/java/com/dipak/job/payload/AuthResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/services/job-portal-user-service/job-portal-user-service/src/main/java/com/dipak/job/payload/AuthResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/job-portal-company-service/job-portal-company-service/src/main/java/com/dipak/job/model/Company.java" beforeDir="false" afterPath="$PROJECT_DIR$/services/job-portal-company-service/job-portal-company-service/src/main/java/com/dipak/job/model/Company.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/job-portal-company-service/job-portal-company-service/src/main/java/com/dipak/job/service/CompanyService.java" beforeDir="false" afterPath="$PROJECT_DIR$/services/job-portal-company-service/job-portal-company-service/src/main/java/com/dipak/job/service/CompanyService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/job-portal-company-service/job-portal-company-service/src/main/java/com/dipak/job/service/impl/CompanyServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/services/job-portal-company-service/job-portal-company-service/src/main/java/com/dipak/job/service/impl/CompanyServiceImpl.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/services/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/services/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -68,22 +79,23 @@
   &quot;customColor&quot;: &quot;&quot;,
   &quot;associatedIndex&quot;: 3
 }</component>
-  <component name="ProjectId" id="3NI9PYLhwRoJ0aHfg64mZ3diP3F" />
+  <component name="ProjectId" id="3NPhBw5V5793uHLnGSiTW34q74D" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;dev&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "dev",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
-      <recent name="com.dipak.job.domain" />
-      <recent name="com.dipak.job.model" />
+      <recent name="com.dipak.job.dto" />
     </key>
   </component>
   <component name="RunManager">
@@ -104,11 +116,11 @@
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="6240138c-e2f8-4824-8b41-4bceab914cc8" name="Changes" comment="" />
-      <created>1796923692310</created>
+      <changelist id="2b280b8a-22a4-4c5f-a347-234cb58b32bf" name="Changes" comment="" />
+      <created>1797154479857</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1796923692310</updated>
+      <updated>1797154479857</updated>
     </task>
     <servers />
   </component>
